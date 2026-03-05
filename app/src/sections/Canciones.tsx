@@ -20,12 +20,6 @@ const canciones = [
     spotifyUrl: 'https://open.spotify.com/track/0Ojn2P3UnXxFmzvrq5izSO',
     descripcion: 'Porque soñar contigo es mi lugar favorito',
   },
-  {
-    titulo: 'Millionaire',
-    artista: 'Kevin Kaarl',
-    descripcion: 'Contigo me siento el más afortunado',
-    youtubeUrl: 'https://www.youtube.com/watch?v=3Uo0JtP0M5k',
-  },
 ];
 
 export default function Canciones() {
